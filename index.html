@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 11 IP Online Test</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Class 11 Information Practices</h1>
+            <p>MP Board Online Test</p>
+            <h3>Total Questions: 100 | Total Marks: 100</h3>
+        </header>
+
+        <div class="student-details">
+            <label for="studentName">Student Name:</label>
+            <input type="text" id="studentName" placeholder="Enter your name">
+
+            <label for="studentClass">Class:</label>
+            <input type="text" id="studentClass" placeholder="Enter your class">
+        </div>
+
+        <div id="quiz"></div>
+
+        <div id="result"></div>
+
+        <div class="buttons">
+            <button id="submitBtn" onclick="submitTest()">Submit Test</button>
+            <button id="restartBtn" onclick="location.reload()">Restart Test</button>
+        </div>
+    </div>
+
+</body>
+</html>
